@@ -19,9 +19,9 @@ botaoTema.addEventListener("click", () => {
   document.body.classList.toggle("tema-claro");
 
   if (document.body.classList.contains("tema-claro")) {
-    botaoTema.textContent = "Dark";
+    botaoTema.textContent = "Escuro";
   } else {
-    botaoTema.textContent = "PT";
+    botaoTema.textContent = "Claro";
   }
 });
 
