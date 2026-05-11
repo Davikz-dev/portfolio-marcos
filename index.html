@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio pessoal de Marcos David Prado Costa, estudante de Ciência da Computação.">
+    <title>Portfólio | Marcos David Prado Costa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho principal do site com menu de navegação -->
+    <header class="cabecalho">
+        <nav class="menu">
+            <a href="#inicio" class="logo">Marcos David</a>
+
+            <button class="botao-menu" id="botao-menu" aria-label="Abrir menu">
+                ☰
+            </button>
+
+            <ul class="links-menu" id="links-menu">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <button class="botao-tema" id="botao-tema" type="button">Tema escuro</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção inicial de apresentação -->
+        <section id="inicio" class="secao destaque">
+            <div class="conteudo-destaque">
+                <p class="etiqueta">Portfólio pessoal</p>
+                <h1>Olá, eu sou Marcos David Prado Costa</h1>
+                <p>
+                    Estudante de Ciência da Computação, apaixonado por tecnologia,
+                    jogos digitais, música e aprendizado constante.
+                </p>
+                <a class="botao-principal" href="#portfolio">Ver meus projetos</a>
+            </div>
+        </section>
+
+        <!-- Seção Sobre Mim -->
+        <section id="sobre" class="secao">
+            <h2>Sobre mim</h2>
+            <p>
+                Meu nome é Marcos David Prado Costa, sou estudante de Ciência da Computação
+                e moro em Barra do Choça, Bahia. Gosto muito de tecnologia e estou sempre
+                buscando aprender mais sobre assuntos que despertam meu interesse.
+            </p>
+            <p>
+                Meus hobbies são jogar jogos digitais, escutar músicas e conhecer coisas novas.
+                Amo música e quase sempre estou ouvindo algo que combina com o momento. Também
+                gosto de jogar vários estilos de jogos, principalmente os que trazem desafios,
+                estratégia e diversão.
+            </p>
+            <div class="cards-sobre">
+                <article>
+                    <h3>Tecnologia</h3>
+                    <p>Interesse constante por computadores, programação, segurança e inovação.</p>
+                </article>
+                <article>
+                    <h3>Jogos digitais</h3>
+                    <p>Gosto de experimentar diferentes tipos de jogos e entender suas mecânicas.</p>
+                </article>
+                <article>
+                    <h3>Música</h3>
+                    <p>A música faz parte da minha rotina e me acompanha em vários momentos.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção Formação -->
+        <section id="formacao" class="secao fundo-alternativo">
+            <h2>Formação</h2>
+            <div class="grade-formacao">
+                <article class="cartao">
+                    <h3>Graduação</h3>
+                    <p>Curso em andamento: Ciência da Computação.</p>
+                    <p>Disciplina: Desenvolvimento Web.</p>
+                </article>
+                <article class="cartao">
+                    <h3>Formação escolar</h3>
+                    <p>Ensino médio completo.</p>
+                </article>
+                <article class="cartao">
+                    <h3>Cursos complementares</h3>
+                    <ul>
+                        <li>Sistemas de CFTV IP</li>
+                        <li>Sistemas de CFTV</li>
+                        <li>Defense IA 3.0 - Vídeo Monitoramento</li>
+                        <li>Outros cursos relacionados à área de monitoramento e tecnologia</li>
+                    </ul>
+                </article>
+                <article class="cartao">
+                    <h3>Idiomas</h3>
+                    <p>Português: nativo.</p>
+                    <p>Inglês: básico.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção Portfólio -->
+        <section id="portfolio" class="secao">
+            <h2>Portfólio</h2>
+            <p>
+                Abaixo estão alguns projetos acadêmicos e atividades desenvolvidas durante
+                minha trajetória de estudos. Conforme eu avançar no curso, este portfólio
+                será atualizado com novos trabalhos.
+            </p>
+
+            <div class="grade-projetos">
+                <article class="projeto">
+                    <h3>Projeto Cofrinho Virtual</h3>
+                    <p>
+                        Projeto acadêmico desenvolvido para praticar lógica de programação
+                        e conceitos de programação orientada a objetos, como classes, métodos
+                        e manipulação de valores.
+                    </p>
+                    <button class="botao-detalhes" type="button" data-projeto="cofrinho">Ver detalhes</button>
+                </article>
+
+                <article class="projeto">
+                    <h3>Portfólio Pessoal Web</h3>
+                    <p>
+                        Site pessoal criado com HTML5, CSS3 e JavaScript puro, contendo
+                        seções de apresentação, formação, portfólio e contato.
+                    </p>
+                    <button class="botao-detalhes" type="button" data-projeto="portfolio">Ver detalhes</button>
+                </article>
+
+                <article class="projeto">
+                    <h3>Calculadora Simples</h3>
+                    <p>
+                        Projeto simples para treinar entrada de dados, operadores matemáticos,
+                        estruturação de tela e interação com o usuário.
+                    </p>
+                    <button class="botao-detalhes" type="button" data-projeto="calculadora">Ver detalhes</button>
+                </article>
+
+                <article class="projeto">
+                    <h3>Página de Apresentação</h3>
+                    <p>
+                        Página estática criada para praticar estrutura HTML, estilização com CSS
+                        e organização visual de informações pessoais ou acadêmicas.
+                    </p>
+                    <button class="botao-detalhes" type="button" data-projeto="pagina">Ver detalhes</button>
+                </article>
+            </div>
+
+            <div id="detalhes-projeto" class="detalhes-projeto" aria-live="polite">
+                Clique em “Ver detalhes” para visualizar mais informações sobre um projeto.
+            </div>
+        </section>
+
+        <!-- Seção Contato com formulário validado em JavaScript -->
+        <section id="contato" class="secao fundo-alternativo">
+            <h2>Contato</h2>
+            <p>
+                Preencha o formulário abaixo para simular o envio de uma mensagem.
+            </p>
+
+            <form id="form-contato" class="formulario" novalidate>
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu e-mail">
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem"></textarea>
+
+                <button type="submit" class="botao-principal">Enviar mensagem</button>
+                <p id="mensagem-formulario" class="mensagem-formulario"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>© 2026 Marcos David Prado Costa | Portfólio pessoal</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
